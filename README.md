@@ -1,6 +1,6 @@
 # Supermarket Management System
 
-A CC 215 Java Swing desktop project demonstrating object-oriented programming and file handling. Reconstructed from the supplied project archive; original readable model classes credited to Group1.
+A CSE 215 Java Swing desktop project demonstrating object-oriented programming and file handling. Reconstructed from the supplied project archive; original readable model classes credited to Group1.
 
 ## Features
 - Administrator and seller login with role checks.
