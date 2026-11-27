@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="SuperMarketManagementSystem" default="jar" basedir=".">
+    <target name="clean"><delete dir="build"/><delete dir="dist"/></target>
+    <target name="compile"><mkdir dir="build/classes"/><javac srcdir="src" destdir="build/classes" encoding="UTF-8" source="8" target="8" includeantruntime="false"/></target>
+    <target name="jar" depends="compile"><mkdir dir="dist"/><jar destfile="dist/SuperMarketManagementSystem.jar" basedir="build/classes"><manifest><attribute name="Main-Class" value="supermarket.Start"/></manifest></jar></target>
+    <target name="run" depends="compile"><java classname="supermarket.Start" fork="true" classpath="build/classes"/></target>
+    <target name="test" depends="compile"><javac srcdir="test" destdir="build/classes" classpath="build/classes" encoding="UTF-8" source="8" target="8" includeantruntime="false"/><java classname="supermarket.StoreTest" fork="true" failonerror="true" classpath="build/classes"/></target>
+</project>

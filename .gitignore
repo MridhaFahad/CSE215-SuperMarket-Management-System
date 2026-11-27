@@ -1,0 +1,9 @@
+/build/
+/dist/
+/data/
+/nbproject/private/
+*.class
+*.jar
+*.log
+.idea/
+.vscode/
